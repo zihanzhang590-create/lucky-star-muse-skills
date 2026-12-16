@@ -1,0 +1,5 @@
+name: "github_skill_scout_safe"
+title: "GitHub 技能安全挖掘"
+description: "Find and vet new Muse or agent skills on GitHub for authenticity, safety, license and fit, reporting before any install. Use when the user asks to discover, evaluate, or install third-party skills."
+category: "Work and knowledge"
+include_in_prompt: true

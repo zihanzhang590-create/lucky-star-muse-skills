@@ -1,0 +1,22 @@
+# 复制到你的项目根目录，改名为 .gitignore
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+cookies.json
+cookie.json
+session.json
+credentials.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+name: "weekly_learn_review"
+title: "每周复盘沉淀"
+description: "Review recent tasks and propose memory or skill updates for user approval, without auto-installing or auto-editing. Use when the user asks to review past work, learn habits, or turn successful workflows into reusable skills."
+category: "Work and knowledge"
+include_in_prompt: true
