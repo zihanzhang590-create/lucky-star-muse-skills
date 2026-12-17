@@ -1,0 +1,6 @@
+---
+name: shared_library_bootstrap
+title: "共享库启动"
+description: "Read the Lucky Star Muse GitHub shared library (BOOT.md, memory/MEMORY.md, relevant skills) before every new session or task so all Muse accounts share the same memory and workflows."
+category: "Work and knowledge"
+include_in_prompt: true
